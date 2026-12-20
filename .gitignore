@@ -1,0 +1,15 @@
+node_modules/
+.output/
+.wxt/
+coverage/
+*.log
+.DS_Store
+
+# Local Playwright profiles (contain extension storage, cookies, API keys during live tests)
+.e2e-profile*/
+docs/screenshots/_*
+
+# Local secrets and internal working docs
+.env
+.env.*
+docs/superpowers/

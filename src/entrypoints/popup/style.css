@@ -1,0 +1,31 @@
+@import '../../shared/theme.css';
+
+html,
+body {
+  width: 360px;
+  min-height: 0;
+}
+
+body {
+  background: var(--bg-0);
+  overflow-x: hidden;
+}
+
+.popup {
+  width: 360px;
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background:
+    radial-gradient(440px 240px at 100% -12%, rgba(250, 30, 78, 0.2), transparent 62%),
+    radial-gradient(380px 220px at -10% 110%, rgba(138, 128, 172, 0.12), transparent 60%),
+    var(--bg-0);
+}
+
+.pop-icon-btn {
+  width: 34px;
+  height: 34px;
+  padding: 0;
+  border-radius: 11px;
+}
