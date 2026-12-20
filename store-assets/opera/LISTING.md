@@ -6,13 +6,15 @@ Copy for https://addons.opera.com/developer/upload/ (upload package: `chat-engli
 | --- | --- |
 | Name | Chat English for Twitch |
 | Version | 0.1.1 |
-| Category | Productivity (Opera has no Translation category; fallback: Social) |
-| License | MIT (see `LICENSE` in the repo) |
+| Category | Translation (portal category list includes it) |
+| License | MIT (see `LICENSE` in the repo) — submitted as License URL `https://github.com/fleames/chat-english-for-twitch/blob/main/LICENSE` |
 | Package | `chat-english-for-twitch-0.1.1-opera.zip` — built from `pnpm build` (`.output/chrome-mv3`, minify off), zipped with `manifest.json` at the archive root |
-| Icon | `icon-128.png` (128×128; manifest ships 16/32/48/128) |
+| Icon | `icon-64.png` (64×64 — the portal's required size on the Media tab); `icon-128.png` kept for reference (manifest ships 16/32/48/128) |
 | Screenshots | `screenshot-1-live-chat-612x408.png` (French + German chats), `screenshot-2-in-browser-612x408.png` (Twitch page: stream + translated chat), `screenshot-3-popup-612x408.png` (popup) — all 612×408, white background |
-| Support page | https://github.com/fleames/chat-english-for-twitch (needs the repo public, or leave blank) |
-| Privacy policy | https://github.com/fleames/chat-english-for-twitch/blob/main/PRIVACY.md (needs the repo public; the same text is in `PRIVACY.md`) |
+| Support page | https://github.com/fleames/chat-english-for-twitch/issues |
+| Privacy policy | https://github.com/fleames/chat-english-for-twitch/blob/main/PRIVACY.md |
+
+**Status:** submitted for moderation on 2026-12-20 — package `310944`, version `0.1.1`. Portal shows "Chat English for Twitch v0.1.1 was submitted. Awaiting moderation." Track progress under Conversation in the developer control panel (`https://addons.opera.com/developer/package/310944/`).
 
 ## Summary (one sentence)
 
