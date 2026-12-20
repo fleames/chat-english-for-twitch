@@ -13,3 +13,7 @@ docs/screenshots/_*
 .env
 .env.*
 docs/superpowers/
+
+# Store submission working files (drawer captures, upload zip)
+store-assets/opera/raw/
+store-assets/opera/*.zip

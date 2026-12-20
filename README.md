@@ -44,6 +44,7 @@ Grab `chat-english-for-twitch-0.1.1.zip` from the [Releases](../../releases) pag
 - `pnpm test` — Vitest unit suite (210 tests: gate, placeholders, pipeline, prompts, router, clients, controller, render, UI, mentions, …)
 - `pnpm build` — production build into `.output/chrome-mv3/` (minify off: Opera Add-ons requires unobfuscated code)
 - `node scripts/make-icons.mjs` — regenerates `public/icon/*.png` with sharp
+- `node scripts/store-shots.mjs` then `node scripts/make-store-assets.mjs` — recaptures the raw live chats/popup/options from a clean profile and composes the 612×408 Opera Add-ons listing images in `store-assets/opera/` (listing copy and reviewer notes live there too)
 
 ### Live end-to-end scripts (real Twitch + real DeepSeek)
 
@@ -62,6 +63,7 @@ Both scripts find the Opera GX executable on their own (`CXE_OPERA=/path/to/oper
 - On-device translation never leaves your computer.
 - Cloud/AI engines receive only the text being translated (plus the last few chat lines as context, if you leave that on) — never usernames, badges, channel names or cookies.
 - API keys stay in `chrome.storage.local`; there are no accounts, no analytics and no servers of ours.
+- Full policy: [PRIVACY.md](PRIVACY.md).
 - Not affiliated with Twitch or Opera.
 
 ## License
